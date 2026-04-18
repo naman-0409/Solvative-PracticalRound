@@ -64,11 +64,3 @@ Run tests with:
 ```bash
 ./mvnw test
 ```
-
-## Improvements With More Time
-
-- Add Flyway migrations and environment-specific config profiles
-- Introduce OpenAPI documentation and request/response examples
-- Add refresh-token support and stronger audit logging
-- Expand member-specific APIs beyond the seeded demo account
-- Add more fine-grained monitoring and structured domain events
